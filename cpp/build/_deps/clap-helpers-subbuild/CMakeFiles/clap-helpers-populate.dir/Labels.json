@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-build.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-download.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-install.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-test.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"clap-helpers-populate"
+		],
+		"name" : "clap-helpers-populate"
+	}
+}

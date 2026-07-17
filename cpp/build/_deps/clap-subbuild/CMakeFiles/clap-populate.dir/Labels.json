@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-build.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-download.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-install.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-test.rule"
+		},
+		{
+			"file" : "/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"clap-populate"
+		],
+		"name" : "clap-populate"
+	}
+}

@@ -1,0 +1,14 @@
+# Target labels
+ clap-helpers-populate
+# Source files and their labels
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/CMakeFiles/clap-helpers-populate-complete.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-build.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-configure.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-download.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-install.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-mkdir.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-patch.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-test.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-subbuild/clap-helpers-populate-prefix/src/clap-helpers-populate-stamp/clap-helpers-populate-update.rule

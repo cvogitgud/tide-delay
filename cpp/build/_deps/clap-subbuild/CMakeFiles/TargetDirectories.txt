@@ -1,0 +1,3 @@
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate.dir
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/edit_cache.dir
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/rebuild_cache.dir

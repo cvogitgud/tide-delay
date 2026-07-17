@@ -1,0 +1,14 @@
+# Target labels
+ clap-populate
+# Source files and their labels
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/CMakeFiles/clap-populate-complete.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-build.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-configure.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-download.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-install.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-mkdir.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-patch.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-test.rule
+/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-subbuild/clap-populate-prefix/src/clap-populate-stamp/clap-populate-update.rule

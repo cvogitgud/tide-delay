@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/cmake_install.cmake",
+		"/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-build/cmake_install.cmake",
+		"/Users/user1/CCRMA_CLAP/ccrma-clap-workshop-2026/tide_delay/cpp/build/_deps/clap-helpers-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
