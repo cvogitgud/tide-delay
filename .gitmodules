@@ -1,3 +1,6 @@
 [submodule "clap-helpers"]
 	path = clap-helpers
 	url = https://github.com/free-audio/clap-helpers.git
+[submodule "cpp/build/_deps/clap-helpers-src"]
+	path = cpp/build/_deps/clap-helpers-src
+	url = https://github.com/free-audio/clap-helpers.git
